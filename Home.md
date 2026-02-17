@@ -26,7 +26,7 @@ Later, Noah gets a call from another volunteer asking about their assigned role.
 At the end of the day, Noah reflects on how important these community events are to him. “If I could manage volunteers, track tasks, and keep everything organized in one place, we could make a bigger impact,” he resolves.
 
 # Business Requirement
-Create a software that assists with managing volunteers, tracking tasks, and keeping everything organized in a single place to reduce clutter, and errors for event staff and coordinators.
+Create a software that assists with managing volunteers, tracking tasks, and keeping everything organized in a single place to reduce clutter and errors for event staff and coordinators.
 
 # Use Cases
 * UC1: Event management
