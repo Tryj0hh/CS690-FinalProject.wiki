@@ -31,11 +31,11 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 # Use Cases
 * UC1: Event management
 * * FR1: Create, update, delete event
+* * FR2: Add volunteers to specific events
 * * NFR1: Should be able to handle multiple events at a time
 
 * UC2: Volunteer registration
 * * FR1: Add, update, delete volunteer
-* * FR1: Assign volunteer to specific event
 * * NFR1: It should be easy to update volunteer list
 * * NFR2: You should be able to update volunteer information on the go (phone, tablet, remote, etc.)
 
@@ -49,5 +49,5 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * * FR1: Maintain tool list
 
 * UC5: Reporting
-* * FR1: View volunteers, Events they will attend, and their specific tasks
+* * FR1: View volunteers, Events they will attend, their specific tasks, and tools they will need
 * * NFR1: Interface must be easy to read and understand for users of all technical experience
