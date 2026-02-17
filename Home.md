@@ -30,24 +30,23 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 
 # Use Cases
 * UC1: Event management
-* * FR1: Create, update, delete event
-* * FR2: Add volunteers to specific events
-* * NFR1: Should be able to handle multiple events at a time
+* * FR1: Create, update, delete event - https://github.com/Tryj0hh/CS690-FinalProject/issues/1
+* * FR2: Add volunteers to specific events - https://github.com/Tryj0hh/CS690-FinalProject/issues/1
+* * NFR1: Should be able to handle multiple events at a time - https://github.com/Tryj0hh/CS690-FinalProject/issues/7
 
 * UC2: Volunteer registration
-* * FR1: Add, update, delete volunteer
-* * NFR1: It should be easy to update volunteer list
-* * NFR2: You should be able to update volunteer information on the go (phone, tablet, remote, etc.)
+* * FR1: Add, update, delete volunteer - https://github.com/Tryj0hh/CS690-FinalProject/issues/2
+* * NFR1: It should be easy to update volunteer list - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
+* * NFR2: You should be able to update volunteer information on the go (phone, tablet, remote, etc.) - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
 
 * UC3: Task assignment
-* * FR1: Assign tasks to volunteers
-* * FR2: Assign specific tools for specific tasks
-* * FR3: Allow users to view their tasks
-* * NFR1: Tasks should be updated immediately
+* * FR1: Assign tasks to volunteers - https://github.com/Tryj0hh/CS690-FinalProject/issues/3
+* * FR2: Assign specific tools for specific tasks - https://github.com/Tryj0hh/CS690-FinalProject/issues/4
+* * NFR1: Tasks should be updated immediately - https://github.com/Tryj0hh/CS690-FinalProject/issues/9
 
 * UC4: Tool management
-* * FR1: Maintain tool list
+* * FR1: Maintain tool list - https://github.com/Tryj0hh/CS690-FinalProject/issues/5
 
 * UC5: Reporting
-* * FR1: View volunteers, Events they will attend, their specific tasks, and tools they will need
-* * NFR1: Interface must be easy to read and understand for users of all technical experience
+* * FR1: View volunteers, Events they will attend, their specific tasks, and tools they will need - https://github.com/Tryj0hh/CS690-FinalProject/issues/6
+* * NFR1: Interface must be easy to read and understand for users of all technical experience - https://github.com/Tryj0hh/CS690-FinalProject/issues/10
