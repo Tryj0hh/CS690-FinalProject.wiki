@@ -26,16 +26,17 @@ Later, Noah gets a call from another volunteer asking about their assigned role.
 At the end of the day, Noah reflects on how important these community events are to him. “If I could manage volunteers, track tasks, and keep everything organized in one place, we could make a bigger impact,” he resolves.
 
 # Business Requirement
-Create a software that assists with managing volunteers, tracking tasks, and keeping everything organized in a single place to reduce clutter and confusion
+Create a software that assists with managing volunteers, tracking tasks, and keeping everything organized in a single place to reduce clutter, and errors for event staff and coordinators.
 
 # Use Cases
 * UC1: Event management
 * * FR1: Create, update, delete event - https://github.com/Tryj0hh/CS690-FinalProject/issues/1
-* * FR2: Add volunteers to specific events - https://github.com/Tryj0hh/CS690-FinalProject/issues/1
+* * FR2: Add volunteers to specific events - https://github.com/Tryj0hh/CS690-FinalProject/issues/11
 * * NFR1: Should be able to handle multiple events at a time - https://github.com/Tryj0hh/CS690-FinalProject/issues/7
 
 * UC2: Volunteer registration
 * * FR1: Add, update, delete volunteer - https://github.com/Tryj0hh/CS690-FinalProject/issues/2
+* * FR2: Allow volunteers to register themselves - https://github.com/Tryj0hh/CS690-FinalProject/issues/12
 * * NFR1: It should be easy to update volunteer list - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
 * * NFR2: You should be able to update volunteer information on the go (phone, tablet, remote, etc.) - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
 
@@ -46,7 +47,19 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 
 * UC4: Tool management
 * * FR1: Maintain tool list - https://github.com/Tryj0hh/CS690-FinalProject/issues/5
+* * FR2: View which tools are associated with which tasks and events - https://github.com/Tryj0hh/CS690-FinalProject/issues/14
 
 * UC5: Reporting
 * * FR1: View volunteers, Events they will attend, their specific tasks, and tools they will need - https://github.com/Tryj0hh/CS690-FinalProject/issues/6
+* * FR2: Allows volunteers to see their assigned task after logging in - https://github.com/Tryj0hh/CS690-FinalProject/issues/13
 * * NFR1: Interface must be easy to read and understand for users of all technical experience - https://github.com/Tryj0hh/CS690-FinalProject/issues/10
+
+# Prioritization
+Prioritization of issues for this program are based on which features will get the program running at a minimal level. This includes being able to create an event and add a volunteer to said event. Following these initial features, the next priority level focuses on features that will add more usability to the program. This includes managing tasks and making the interface easier to use. The lowest priority features are centered around non-mangers using the program, primarily volunteers registering themselves and allowing volunteers to view the specific tasks they are assigned.
+
+# Constraints
+* The UI will be console-based.
+* Must use dotnet latest version (10 currently)
+
+# Prototype
+<img width="1261" height="738" alt="image" src="https://github.com/user-attachments/assets/5adee0ce-8706-415a-b927-8183cfedccbe" />
