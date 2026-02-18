@@ -37,7 +37,7 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * UC2: Volunteer registration
 * * FR1: Add, update, delete volunteer - https://github.com/Tryj0hh/CS690-FinalProject/issues/2
 * * FR2: Allow volunteers to register themselves - https://github.com/Tryj0hh/CS690-FinalProject/issues/12
-* * NFR1: It should be easy to update volunteer list - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
+* * NFR1: The program should allow managers to update volunteer records within 3 clicks of the main dashboard - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
 * * NFR2: You should be able to update volunteer information on the go (phone, tablet, remote, etc.) - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
 
 * UC3: Task assignment
@@ -52,7 +52,7 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * UC5: Reporting
 * * FR1: View volunteers, Events they will attend, their specific tasks, and tools they will need - https://github.com/Tryj0hh/CS690-FinalProject/issues/6
 * * FR2: Allows volunteers to see their assigned task after logging in - https://github.com/Tryj0hh/CS690-FinalProject/issues/13
-* * NFR1: Interface must be easy to read and understand for users of all technical experience - https://github.com/Tryj0hh/CS690-FinalProject/issues/10
+* * NFR1: Interface must follow consistent layout for non-technical users - https://github.com/Tryj0hh/CS690-FinalProject/issues/10
 
 # Prioritization
 Prioritization of issues for this program are based on which features will get the program running at a minimal level. This includes being able to create an event and add a volunteer to said event. Following these initial features, the next priority level focuses on features that will add more usability to the program. This includes managing tasks and making the interface easier to use. The lowest priority features are centered around non-mangers using the program, primarily volunteers registering themselves and allowing volunteers to view the specific tasks they are assigned.
