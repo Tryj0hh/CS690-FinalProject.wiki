@@ -42,7 +42,7 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * UC3: Task assignment
 * * FR1: Assign tasks to volunteers - https://github.com/Tryj0hh/CS690-FinalProject/issues/3
 * * FR2: Assign specific tools for specific tasks - https://github.com/Tryj0hh/CS690-FinalProject/issues/4
-* * NFR1: Tasks should be updated immediately - https://github.com/Tryj0hh/CS690-FinalProject/issues/9
+* * NFR1: Tasks should be updated within 3 seconds of submission - https://github.com/Tryj0hh/CS690-FinalProject/issues/9
 
 * UC4: Tool management
 * * FR1: Maintain tool list - https://github.com/Tryj0hh/CS690-FinalProject/issues/5
