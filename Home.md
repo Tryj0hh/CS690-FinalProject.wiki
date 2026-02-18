@@ -37,8 +37,7 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * UC2: Volunteer registration
 * * FR1: Add, update, delete volunteer - https://github.com/Tryj0hh/CS690-FinalProject/issues/2
 * * FR2: Allow volunteers to register themselves - https://github.com/Tryj0hh/CS690-FinalProject/issues/12
-* * NFR1: The program should allow managers to update volunteer records within 3 clicks of the main dashboard - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
-* * NFR2: You should be able to update volunteer information on the go (phone, tablet, remote, etc.) - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
+* * NFR1: You should be able to update volunteer information on the go (phone, tablet, remote, etc.) - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
 
 * UC3: Task assignment
 * * FR1: Assign tasks to volunteers - https://github.com/Tryj0hh/CS690-FinalProject/issues/3
