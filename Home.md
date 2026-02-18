@@ -32,7 +32,7 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * UC1: Event management
 * * FR1: Create, update, delete event - https://github.com/Tryj0hh/CS690-FinalProject/issues/1
 * * FR2: Add volunteers to specific events - https://github.com/Tryj0hh/CS690-FinalProject/issues/11
-* * NFR1: Should be able to handle multiple events at a time - https://github.com/Tryj0hh/CS690-FinalProject/issues/7
+* * NFR1: Should be able to handle 10 events at a time without performance degradation - https://github.com/Tryj0hh/CS690-FinalProject/issues/7
 
 * UC2: Volunteer registration
 * * FR1: Add, update, delete volunteer - https://github.com/Tryj0hh/CS690-FinalProject/issues/2
