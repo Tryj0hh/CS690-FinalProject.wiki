@@ -32,7 +32,7 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * UC1: Create and manage events
 * * FR1: The system shall allow managers to create, update, delete events - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/1)
 * * FR2: The system shall allow managers to set a maximum number of volunteers for an event - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/11)
-* * NFR1: Should be able to handle 10 events at a time without performance degradation - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/7)
+* * NFR1: The system should be able to handle 10 events at a time without performance degradation - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/7)
 
 * UC2: Register and manage volunteers
 * * FR1: The system shall allow managers to add, update, delete volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/2)
@@ -42,7 +42,7 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * UC3: Assign roles and tasks
 * * FR1: The system shall allow managers to assign tasks to volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/3)
 * * FR2: The system shall display a list of unallocated tasks - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/4)
-* * NFR1: Tasks should be updated within 3 seconds of submission - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/9)
+* * NFR1: The system should update task allocation within 3 seconds of submission - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/9)
 
 * UC4: Manage resources and tools
 * * FR1: The system shall allow managers to maintain a tool list - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/5)
@@ -51,7 +51,7 @@ Create a software that assists with managing volunteers, tracking tasks, and kee
 * UC5: Create reports and summaries
 * * FR1: The system shall create a report showing volunteer names, Events they will attend, their specific tasks, and tools they will need - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/6)
 * * FR2: The system shall allow managers to view total sign ups for a specific event - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/13)
-* * NFR1: Interface must follow consistent layout for non-technical users - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/10)
+* * NFR1: The system reporting interface must follow consistent layout for non-technical users - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/10)
 
 # Prioritization
 Prioritization of issues for this program is based on the significance of these specific issue to the use of the program. High priority issues are seen as significant requirements for the system to function. Without these functions, the program would not run in any useful capacity. Medium priority issues are functions that will make the program easier to use and will increase the quality of the program over bare-minimum function. Low priority issues are seen as important to the overall program, but not required during the initial iterations of the program.
