@@ -61,4 +61,4 @@ Prioritization of issues for this program is based on the significance of these 
 * Must use dotnet latest version (10 currently)
 
 # Prototype
-<img width="571" height="672" alt="image" src="https://github.com/user-attachments/assets/443ddeb8-f14d-4996-adbc-abeacca415a2" />
+<img width="555" height="662" alt="image" src="https://github.com/user-attachments/assets/8ddd7ffe-1b87-4912-b0ae-28e433cdf54b" />
