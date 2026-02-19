@@ -29,36 +29,36 @@ At the end of the day, Noah reflects on how important these community events are
 Create a software that assists with managing volunteers, tracking tasks, and keeping everything organized in a single place to reduce clutter and errors for event staff and coordinators.
 
 # Use Cases
-* UC1: Event management
-* * FR1: Create, update, delete event - https://github.com/Tryj0hh/CS690-FinalProject/issues/1
-* * FR2: Add volunteers to specific events - https://github.com/Tryj0hh/CS690-FinalProject/issues/11
-* * NFR1: Should be able to handle 10 events at a time without performance degradation - https://github.com/Tryj0hh/CS690-FinalProject/issues/7
+* UC1: Create and manage events
+* * FR1: The system shall allow managers to create, update, delete events - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/1)
+* * FR2: The system shall allow managers to set a maximum number of volunteers for an event - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/11)
+* * NFR1: Should be able to handle 10 events at a time without performance degradation - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/7)
 
-* UC2: Volunteer registration
-* * FR1: Add, update, delete volunteer - https://github.com/Tryj0hh/CS690-FinalProject/issues/2
-* * FR2: Allow volunteers to register themselves - https://github.com/Tryj0hh/CS690-FinalProject/issues/12
-* * NFR1: You should be able to update volunteer information on the go (phone, tablet, remote, etc.) - https://github.com/Tryj0hh/CS690-FinalProject/issues/8
+* UC2: Register and manage volunteers
+* * FR1: The system shall allow managers to add, update, delete volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/2)
+* * FR2: The system shall not allow more sign ups when all volunteer slots have been filled - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/12)
+* * NFR1: The system shall support updating volunteer information from mobile devices, tablets, and desktop browsers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/8)
 
-* UC3: Task assignment
-* * FR1: Assign tasks to volunteers - https://github.com/Tryj0hh/CS690-FinalProject/issues/3
-* * FR2: Assign specific tools for specific tasks - https://github.com/Tryj0hh/CS690-FinalProject/issues/4
-* * NFR1: Tasks should be updated within 3 seconds of submission - https://github.com/Tryj0hh/CS690-FinalProject/issues/9
+* UC3: Assign roles and tasks
+* * FR1: The system shall allow managers to assign tasks to volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/3)
+* * FR2: The system shall display a list of unallocated tasks - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/4)
+* * NFR1: Tasks should be updated within 3 seconds of submission - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/9)
 
-* UC4: Tool management
-* * FR1: Maintain tool list - https://github.com/Tryj0hh/CS690-FinalProject/issues/5
-* * FR2: View which tools are associated with which tasks and events - https://github.com/Tryj0hh/CS690-FinalProject/issues/14
+* UC4: Manage resources and tools
+* * FR1: The system shall allow managers to maintain a tool list - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/5)
+* * FR2: The system shall show which tools are associated with which tasks and events - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/14)
 
-* UC5: Reporting
-* * FR1: View volunteers, Events they will attend, their specific tasks, and tools they will need - https://github.com/Tryj0hh/CS690-FinalProject/issues/6
-* * FR2: Allows volunteers to see their assigned task after logging in - https://github.com/Tryj0hh/CS690-FinalProject/issues/13
-* * NFR1: Interface must follow consistent layout for non-technical users - https://github.com/Tryj0hh/CS690-FinalProject/issues/10
+* UC5: Create reports and summaries
+* * FR1: The system shall create a report showing volunteer names, Events they will attend, their specific tasks, and tools they will need - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/6)
+* * FR2: The system shall allow managers to view total sign ups for a specific event - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/13)
+* * NFR1: Interface must follow consistent layout for non-technical users - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/10)
 
 # Prioritization
-Prioritization of issues for this program are based on which features will get the program running at a minimal level. This includes being able to create an event and add a volunteer to said event. Following these initial features, the next priority level focuses on features that will add more usability to the program. This includes managing tasks and making the interface easier to use. The lowest priority features are centered around non-mangers using the program, primarily volunteers registering themselves and allowing volunteers to view the specific tasks they are assigned.
+Prioritization of issues for this program is based on the significance of these specific issue to the use of the program. High priority issues are seen as significant requirements for the system to function. Without these functions, the program would not run in any useful capacity. Medium priority issues are functions that will make the program easier to use and will increase the quality of the program over bare-minimum function. Low priority issues are seen as important to the overall program, but not required during the initial iterations of the program.
 
 # Constraints
 * The UI will be console-based.
 * Must use dotnet latest version (10 currently)
 
 # Prototype
-<img width="1261" height="738" alt="image" src="https://github.com/user-attachments/assets/5adee0ce-8706-415a-b927-8183cfedccbe" />
+<img width="568" height="709" alt="image" src="https://github.com/user-attachments/assets/a3d5088a-8288-46cb-80e3-0ca5a934b441" />
