@@ -41,12 +41,13 @@ Noah requires a centralized event management system to reduce errors associated 
 
 * UC3: Assign roles and tasks
 * * FR1: The system shall allow managers to assign tasks to volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/3)
-* * FR2: The system shall display a list of unallocated tasks - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/4)
+* * FR2: The system shall show managers which tasks are unallocated - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/4)
+* * FR3: The system shall allow managers to add, update, delete tasks - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/15)
 * * NFR1: The system should update task allocation within 3 seconds of submission - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/9)
 
 * UC4: Manage resources and tools
 * * FR1: The system shall allow managers to maintain a tool list - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/5)
-* * FR2: The system shall show which tools are associated with which tasks and events - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/14)
+* * FR2: The system shall allow tool allocation during task creation - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/14)
 
 * UC5: Create reports and summaries
 * * FR1: The system shall create a report showing volunteer names, Events they will attend, their specific tasks, and tools they will need - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/6)
