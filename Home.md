@@ -46,7 +46,7 @@ Noah requires a centralized event management system to reduce errors associated 
 
 * UC4: Manage resources and tools
 * * FR1: The system shall allow managers to add and delete tools - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/5)
-* * FR2: The system shall allow managers to assign tools to tasks - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/14)
+* * FR2: The system shall allow managers to assign tools to volunteers- [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/14)
 
 * UC5: Create reports and summaries
 * * FR1: The system shall create a report showing Event name, volunteers attending, tasks to be completed and why is assigned to them, and which tools will be needed - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/6)
