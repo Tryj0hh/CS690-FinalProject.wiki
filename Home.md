@@ -30,27 +30,26 @@ Noah requires a centralized event management system to reduce errors associated 
 
 # Use Cases
 * UC1: Create and manage events
-* * FR1: The system shall allow managers to create, update, delete events - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/1)
+* * FR1: The system shall allow managers to create and delete events - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/1)
 * * FR2: The system shall allow managers to set a maximum number of volunteers for an event - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/11)
 * * NFR1: The system should be able to handle 10 events at a time without performance degradation - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/7)
 
 * UC2: Register and manage volunteers
-* * FR1: The system shall allow managers to add, update, delete volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/2)
+* * FR1: The system shall allow managers to add and delete volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/2)
 * * FR2: The system shall not allow more sign ups when all volunteer slots have been filled - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/12)
 * * NFR1: The system shall support updating volunteer information from mobile devices, tablets, and desktop browsers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/8)
 
 * UC3: Assign roles and tasks
 * * FR1: The system shall allow managers to assign tasks to volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/3)
-* * FR2: The system shall show managers which tasks are unallocated - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/4)
-* * FR3: The system shall allow managers to add, update, delete tasks - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/15)
+* * FR3: The system shall allow managers to add and delete tasks - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/15)
 * * NFR1: The system should update task allocation within 3 seconds of submission - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/9)
 
 * UC4: Manage resources and tools
-* * FR1: The system shall allow managers to maintain a tool list - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/5)
-* * FR2: The system shall allow tool allocation during task creation - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/14)
+* * FR1: The system shall allow managers to add and delete tools - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/5)
+* * FR2: The system shall allow managers to assign tools to tasks - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/14)
 
 * UC5: Create reports and summaries
-* * FR1: The system shall create a report showing volunteer names, Events they will attend, their specific tasks, and tools they will need - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/6)
+* * FR1: The system shall create a report showing Event name, volunteers attending, tasks to be completed and why is assigned to them, and which tools will be needed - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/6)
 * * FR2: The system shall allow managers to view total sign ups for a specific event - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/13)
 * * NFR1: The system reporting interface must follow consistent layout for non-technical users - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/10)
 
