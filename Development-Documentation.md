@@ -1,6 +1,6 @@
 EventTracker is a console based, dotnet project
 # Version 1.0.0
-## Implementation
+## Implemented Features
 * FR1: Add and delete events - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/1)
 * FR2: Add and delete volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/2)
 * FR3: Assign tasks to volunteers - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/3)
