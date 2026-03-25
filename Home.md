@@ -49,7 +49,7 @@ Noah requires a centralized event management system to reduce errors associated 
 * * FR2: The system shall allow managers to assign tools to volunteers- [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/14)
 
 * UC5: Create reports and summaries
-* * FR1: The system shall create a report showing Event name, volunteers attending, tasks to be completed and why is assigned to them, and which tools will be needed - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/6)
+* * FR1: The system shall create a report showing Event name, volunteers attending, assigned tasks, and assigned tools - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/6)
 * * FR2: The system shall allow managers to view total sign ups for a specific event - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/13)
 * * NFR1: The system reporting interface must follow consistent layout for non-technical users - [Issue](https://github.com/Tryj0hh/CS690-FinalProject/issues/10)
 
