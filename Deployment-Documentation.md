@@ -33,11 +33,11 @@ Run:
 ```dotnet run```
 
 # File Storage
-## The application stores data in the following files:
-* events.txt
-* volunteers.txt
-* tasks.txt
-* tools.txt
+* The application stores data in the following files:
+* * events.txt
+* * volunteers.txt
+* * tasks.txt
+* * tools.txt
 
 # File Formats
 * events.txt → EventName|MaxVolunteers
