@@ -37,20 +37,20 @@ Requirements for adding a volunteer
 * * Generate Complete Report: Displays all volunteers with their assigned event, task, and tool
 * * Show Total Sign Ups: Displays total number of volunteers (if implemented)
 
-#Data Storage
+# Data Storage
 All data is automatically saved and loaded using local text files:
 * events.txt
 * volunteers.txt
 * tasks.txt
 * tools.txt
 
-#Notes
+# Notes
 
 * No manual saving is required
 * Data persists between runs
 * Reports reflect current stored data
 
-#Limitations
+# Limitations
 
 * No duplicate validation
 * No search or filtering functionality
