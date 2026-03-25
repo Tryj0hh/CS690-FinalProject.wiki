@@ -16,6 +16,7 @@ Or download the project as a ZIP file and extract it
 # Setup
 
 Open a terminal in the project folder
+
 Restore dependencies using:
 
 ```dotnet restore```
