@@ -10,12 +10,16 @@ Or download the project as a ZIP file and extract it
 
 # Prerequisites
 
-* .NET SDK (version 6.0 or higher) must be installed
+* [.NET SDK (version 6.0 or higher) must be installed](https://dotnet.microsoft.com/en-us/download/dotnet?cid=getdotnetcorecli)
 * A command line terminal (Command Prompt, PowerShell, or terminal on macOS/Linux)
 
 # Setup
 
 Open a terminal in the project folder
+
+Navigate to the project folder containing the .csproj file:
+
+```cd CS690-FinalProject/EventTracker/EventTracker```
 
 Restore dependencies using:
 
@@ -24,10 +28,6 @@ Restore dependencies using:
 Install required package:
 
 ```dotnet add package Spectre.Console```
-
-Navigate to the project folder containing the .csproj file:
-
-```cd EventTracker/EventTracker```
 
 Run:
 
