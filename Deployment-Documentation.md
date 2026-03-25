@@ -2,6 +2,8 @@ This page explains how to download, install, and run the EventTracker applicatio
 
 # Downloading the Application
 
+Open a terminal
+
 Clone the repository using:
 
 ```git clone <repository-url>```
@@ -14,8 +16,6 @@ Or download the project as a ZIP file and extract it
 * A command line terminal (Command Prompt, PowerShell, or terminal on macOS/Linux)
 
 # Setup
-
-Open a terminal in the project folder
 
 Navigate to the project folder containing the .csproj file:
 
