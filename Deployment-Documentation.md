@@ -11,6 +11,7 @@ Or download the project as a ZIP file and extract it
 # Prerequisites
 
 .NET SDK (version 6.0 or higher) must be installed
+
 A command line terminal (Command Prompt, PowerShell, or terminal on macOS/Linux)
 
 # Setup
