@@ -21,6 +21,7 @@ Requirements for adding a volunteer
 * At least one event must exist
 * At least one task must exist
 * At least one tool must exist
+* Event must not be at max capacity
 
 ## Tasks
 
@@ -35,7 +36,7 @@ Requirements for adding a volunteer
 ## Reports
 
 * * Generate Complete Report: Displays all volunteers with their assigned event, task, and tool
-* * Show Total Sign Ups: Displays total number of volunteers (if implemented)
+* * Show Total Sign Ups: Displays total number of volunteers
 
 # Data Storage
 All data is automatically saved and loaded using local text files:
