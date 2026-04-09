@@ -16,7 +16,7 @@ Select a task
 Select a tool
 * Delete Volunteer: Remove a volunteer from the system
 
-Requirements for adding a volunteer
+**Requirements for adding a volunteer**
 
 * At least one event must exist
 * At least one task must exist
