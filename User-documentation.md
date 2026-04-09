@@ -4,8 +4,8 @@ EventTracker is a console-based application used to manage events, volunteers, t
 
 ## Events
 
-* * Add Event: Create a new event with a maximum volunteer capacity
-* * Delete Event: Remove an existing event
+* Add Event: Create a new event with a maximum volunteer capacity
+* Delete Event: Remove an existing event
 
 ## Volunteers
 
@@ -25,18 +25,18 @@ Requirements for adding a volunteer
 
 ## Tasks
 
-* * Add Task: Create a new task
-* * Delete Task: Remove an existing task
+* Add Task: Create a new task
+* Delete Task: Remove an existing task
 
 ## Tools
 
-* * Add Tool: Create a new tool
-* * Delete Tool: Remove an existing tool
+* Add Tool: Create a new tool
+* Delete Tool: Remove an existing tool
 
 ## Reports
 
-* * Generate Complete Report: Displays all volunteers with their assigned event, task, and tool
-* * Show Total Sign Ups: Displays total number of volunteers
+* Generate Complete Report: Displays all volunteers with their assigned event, task, and tool
+* Show Total Sign Ups: Displays total number of volunteers
 
 # Data Storage
 All data is automatically saved and loaded using local text files:
