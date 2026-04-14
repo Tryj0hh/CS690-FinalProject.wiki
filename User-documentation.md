@@ -36,7 +36,7 @@ Select a tool
 ## Reports
 
 * Generate Complete Report: Displays all volunteers with their assigned event, task, and tool
-* Show Total Sign Ups: Displays total number of volunteers
+* Show Total Sign Ups: Displays total number of volunteers for a selected event
 
 # Data Storage
 All data is automatically saved and loaded using local text files:
